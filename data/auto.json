@@ -4,14 +4,6 @@
   "renovado": "2026-12-28T05:00:38.585Z",
   "comparados": [
     {
-      "asin": "B0FKB9BSVS",
-      "titulo": "Forté Pharma Hialsorb Cold Pack 2 x 100 ml | Alivio Articular y Muscular",
-      "imagen": "https://m.media-amazon.com/images/I/41BMcjhbPBL._SL500_.jpg",
-      "n": 2,
-      "auto": true,
-      "categoria": ""
-    },
-    {
       "asin": "B0FX5217CY",
       "titulo": "Moulinex Easy Fry XL Surface, Freidora de aire 2200W, Doble resistencia | Cocción Uniforme, Cesta Ancha, 10 Programas Au",
       "imagen": "https://m.media-amazon.com/images/I/41iYBy743EL._SL500_.jpg",
@@ -66,15 +58,7 @@
       "n": 1,
       "auto": true,
       "categoria": ""
-    },
-    {
-      "asin": "B0GYPSFX56",
-      "titulo": "biped SHOE STRETCH spray ensanchador zapatos – suavizante de cuero reduce presión – spray para estirar cuero liso y ante",
-      "imagen": "https://m.media-amazon.com/images/I/41r94r4XeWL._SL500_.jpg",
-      "n": 1,
-      "auto": true,
-      "categoria": ""
     }
   ],
-  "actualizado": "2026-12-28T05:00:38.585Z"
+  "actualizado": "2026-12-29T05:00:07.666Z"
 }
